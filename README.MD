@@ -61,3 +61,33 @@ Enter second number: 10
 Enter your choice: 1
 
 Addition = 30.0
+
+
+# Student Grade Calculator
+
+## About Project
+This is a Python project that calculates
+student total marks, percentage and grade.
+
+## Features
+- Enter student name
+- Enter marks of 5 subjects
+- Calculate total marks
+- Calculate percentage
+- Display student grade
+
+## Technologies Used
+- Python
+- If-elif-else
+- Variables
+- Input and Output
+
+## How to Run
+python student_grade_calculator.py
+
+## Sample Output
+Student Name: Rahul
+Total Marks: 400 / 500
+Percentage: 80%
+Grade: A
+
