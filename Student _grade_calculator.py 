@@ -1,0 +1,36 @@
+
+print("===== STUDENT GRADE CALCULATOR =====")
+
+name = input("Enter student name: ")
+
+sub1 = float(input("Enter English marks: "))
+sub2 = float(input("Enter Hindi marks: "))
+sub3 = float(input("Enter Maths marks: "))
+sub4 = float(input("Enter Computer marks: "))
+sub5 = float(input("Enter Science marks: "))
+
+total = sub1 + sub2 + sub3 + sub4 + sub5
+
+percentage = total / 5
+
+print("\nStudent Name:", name)
+print("Total Marks:", total, "/ 500")
+print("Percentage:", percentage, "%")
+
+if percentage >= 90:
+    print("Grade: A+")
+
+elif percentage >= 80:
+    print("Grade: A")
+
+elif percentage >= 70:
+    print("Grade: B")
+
+elif percentage >= 60:
+    print("Grade: C")
+
+elif percentage >= 40:
+    print("Grade: D")
+
+else:
+    print("Grade: Fail")
