@@ -91,3 +91,49 @@ Total Marks: 400 / 500
 Percentage: 80%
 Grade: A
 
+
+
+
+# Number Guessing Game 🎮
+
+## About Project
+This is a simple Python mini project.
+In this game, the computer generates a random
+number between 1 and 100.
+The user has to guess the correct number.
+
+## Features
+- Random number generation
+- User input
+- Too High and Too Low hints
+- Counts total attempts
+- Congratulation message
+
+## Technologies Used
+- Python
+- Random Module
+- While Loop
+- If-elif-else
+- Break Statement
+
+## How to Run
+python number_guessing_game.py
+
+## Sample Output
+
+===== NUMBER GUESSING GAME =====
+
+Guess a number (1-100): 30
+Too low! Try again.
+
+Guess a number (1-100): 70
+Too high! Try again.
+
+Guess a number (1-100): 50
+Congratulations! You guessed the correct number.
+
+Total attempts: 3
+
+## Author
+BCA Student
+
