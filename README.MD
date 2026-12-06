@@ -137,3 +137,64 @@ Total attempts: 3
 ## Author
 BCA Student
 
+
+
+
+
+# Student Management System 🎓
+
+## About Project
+This is a simple Python project used to manage student records.
+It allows users to add and view student details.
+
+## Features
+- Add Student Details
+- View Student Records
+- Store Student Name
+- Store Roll Number
+- Store Marks
+- Exit the Program
+
+## Technologies Used
+- Python
+- List
+- Dictionary
+- Functions
+- While Loop
+- If-elif-else
+- User Input
+
+## Concepts Used
+- append()
+- len()
+- for loop
+- break statement
+
+## How to Run
+python student_management_system.py
+
+## Sample Output
+
+===== STUDENT MANAGEMENT SYSTEM =====
+
+1. Add Student
+2. View Students
+3. Exit
+
+Enter your choice: 1
+
+Enter student name: Rahul
+Enter roll number: 101
+Enter marks: 85
+
+Student added successfully!
+
+Enter your choice: 2
+
+Name: Rahul
+Roll Number: 101
+Marks: 85
+
+## Author
+BCA Student
+
