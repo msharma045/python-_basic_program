@@ -22,6 +22,30 @@ python "python mini project.py"
 ## Author
 BCA Student
 
+## Calculator Project
+
+### About
+This is a simple Python calculator project.
+
+### Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+### Concepts Used
+- Variables
+- Input and Output
+- If-elif-else
+- Arithmetic Operators
+
+### How to Run
+python calculator.py
+
+### Output
+Addition = 30.0
+
+
 
 output _
 ===== SIMPLE CALCULATOR =====
