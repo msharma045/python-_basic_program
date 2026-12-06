@@ -21,3 +21,19 @@ python "python mini project.py"
 
 ## Author
 BCA Student
+
+
+output _
+===== SIMPLE CALCULATOR =====
+
+Enter first number: 20
+Enter second number: 10
+
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+
+Enter your choice: 1
+
+Addition = 30.0
