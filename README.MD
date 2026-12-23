@@ -198,3 +198,55 @@ Marks: 85
 ## Author
 BCA Student
 
+
+
+
+# Student Marks Management System
+
+## Project Description
+Student Marks Management System is a simple Python project that helps calculate students' total marks, percentage, result, and grade.
+
+## Features
+- Enter student name
+- Enter marks of 5 subjects
+- Calculate total marks
+- Calculate percentage
+- Check Pass or Fail
+- Calculate student grade
+
+## Technologies Used
+- Python 3
+
+## Python Concepts Used
+- Variables
+- Input and Output
+- Data Types
+- Lists
+- For Loop
+- If-Else Conditions
+- Built-in Functions (sum(), min())
+
+## How to Run the Project
+
+1. Install Python.
+2. Open the project folder.
+3. Open the terminal.
+4. Run this command:
+
+python student_marks.py
+
+## Example Output
+
+Enter student name: Rahul
+Subject Marks: [80, 75, 90, 85, 70]
+Total Marks: 400
+Percentage: 80.0
+Result: PASS
+Grade: B
+
+## Purpose
+The purpose of this project is to practice Python basics and understand how to manage student marks using programming.
+
+## Author
+Created as a beginner Python learning project.
+
