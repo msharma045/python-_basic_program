@@ -196,7 +196,7 @@ Roll Number: 101
 Marks: 85
 
 ## Author
-BCA Student
+mrityunjay sharma 
 
 
 
@@ -248,5 +248,58 @@ Grade: B
 The purpose of this project is to practice Python basics and understand how to manage student marks using programming.
 
 ## Author
-Created as a beginner Python learning project.
+mrityunjay sharma 
+
+
+# Student Report Card System
+
+## About Project
+Student Report Card System is a Python mini project that helps calculate student marks, total, percentage, grade and result.
+
+## Features
+- Enter Student Name
+- Enter Roll Number
+- Enter 5 Subject Marks
+- Calculate Total Marks
+- Calculate Percentage
+- Calculate Grade
+- Check Pass or Fail
+- Minimum 33 Marks Required in Each Subject
+
+## Technologies Used
+- Python
+
+## Subjects
+1. Maths
+2. Science
+3. Hindi
+4. English
+5. Biology
+
+## Grading System
+
+| Percentage | Grade |
+|---|---|
+| 60% or above | A |
+| 50% or above | B |
+| 33% or above | C |
+| Below 33 marks in any subject | F |
+
+## Passing Criteria
+- Each subject must have at least 33 marks.
+- If any subject has less than 33 marks, the student will fail.
+
+## How to Run
+1. Install Python.
+2. Open Python IDLE.
+3. Open the project file.
+4. Press F5 to run the program.
+5. Enter student details and marks.
+
+## Project Type
+Python Mini Project
+
+## Author
+mrityunjay sharma 
+
 
